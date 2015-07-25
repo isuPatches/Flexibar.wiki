@@ -1,1 +1,1 @@
-Welcome to the Flexi-bar wiki!
+Welcome to the Flexibar wiki!
