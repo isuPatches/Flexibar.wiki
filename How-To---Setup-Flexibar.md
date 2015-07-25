@@ -37,7 +37,7 @@ Unfortunately IE7 sucks...so yea...there are two stylesheets :(
 <![endif]-->
 ```
 
-### Step 3 - Adding flexibar and highlighting the user's location
+### Step 3 - Adding Flexibar and highlighting the user's location
 
 This is just a simple include with PHP and some JavaScript to alter the CSS class for the id you want to highlight.
 
