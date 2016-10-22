@@ -1,1 +1,1 @@
-Email: <a href="mailto:patches@rockthepatch.com">patches@rockthepatch.com</a>
+<a href="mailto:isuPatches@yahoo.com">Email Patches</a>
